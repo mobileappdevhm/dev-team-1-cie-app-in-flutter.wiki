@@ -17,11 +17,11 @@ There are several problems of the traditional way which make the users feel unco
 ### Our Concept
 
 
-[StoryBoard](HomePage/StoryBoard.md)
+[StoryBoard](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/StoryBoard)
 
-[Persona](HomePage/Persona)
+[Persona](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Persona)
 
-[Prototype](HomePage/Prototype)
+[Prototype](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Prototype)
 
 ### Our Solution
 The CiE application will provide faster and simpler for the users. Some solutions are providing in the concept section. We are going to provide tools and resources for users in the application. We are going to listen to users and improve the application to guarantee that our users will come back to use our product again.  
@@ -33,5 +33,6 @@ The CiE application will provide faster and simpler for the users. Some solution
 3. Sprint 1  :white_check_mark:
 4. Sprint 2  Current
 
-[Resource]()
+[Resource](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Resource)
+
 [CiEapp Wiki](https://github.com/mobileappdevhm/CiEApp/wiki)
