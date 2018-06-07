@@ -18,9 +18,14 @@ Review only saved courses from the course tab. Favorite course can be enrolled i
 
 ### Next steps:
 * Link with database.
-* Make the page able to asign the data.
+* Make the registration possible.
 
 ### Screenshot
-### Login Screen
-![Login Screen](Images/Sprint1/Favorite/favorite1.png)
+### Favorite Tab(Sprint 2)
+![Favorite Tab](Images/Sprint2/Favorite/favorite1.png)
 
+### Favorite Tab(Sprint 1)
+![Favorite Tab](Images/Sprint1/Favorite/favorite1.png)
+
+### Conclusion
+- UI was improved.

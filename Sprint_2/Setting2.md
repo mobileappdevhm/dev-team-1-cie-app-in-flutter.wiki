@@ -19,7 +19,15 @@ Let the users able to see personal info and keep track with the courses. All inf
 * Retrieve the data from the database.
 
 ### Screenshot
-### Setting Screen with personal info
+### Setting Screen with personal info(Sprint2)
+![Setting Screen with personal info](Images/Sprint2/Setting/setting1.png)
+
+### Setting Screen with personal info(Sprint1)
 ![Setting Screen with personal info](Images/Sprint1/Setting/setting1.png)
+
 ### Previous courses reviewer
-![Previous courses reviewer](Images/Sprint1/Setting/setting2.png)
+![Previous courses reviewer](Images/Sprint2/Setting/setting2.png)
+
+### Conclusion
+- UI was improved.
+	- Users can see better view of previous courses.
