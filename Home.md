@@ -18,7 +18,7 @@
 
 
 [StoryBoard](https://github.com/mobileappdevhm/CiEApp/wiki/HomePage/StoryBoard)
-[Persona](https://github.com/mobileappdevhm/CiEApp/wiki/HomePage/Persona)
+<p>[Persona](https://github.com/mobileappdevhm/CiEApp/wiki/HomePage/Persona)</p>
 
 
 <h3>The Solution</h3>
