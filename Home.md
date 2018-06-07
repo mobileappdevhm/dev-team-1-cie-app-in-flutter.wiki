@@ -2,28 +2,29 @@
 <dl> 
 
 <dt>Our Goal
-	<dd>The CiE, "Courses in English" is an application which provide detail of the courses and enrollment process to MUAS students and exchange students. The application must be simple and efficient to use for any users.
+	<dd>	The CiE, "Courses in English" is an application which provide detail of the courses and enrollment process to MUAS students and exchange students. The application must be simple and efficient to use for any users.
 
 <dt>The Problem
-	<dd>There are several problems of the traditional way which make the users feel uncomfortable with the selection of the courses in English. The problem will be list below:  
+	<dd>	There are several problems of the traditional way which make the users feel uncomfortable with the selection of the courses in English. The problem will be list below:  
+**</dl>
+
+<dd>1. Based on outsource, Primuss
+<dd>2. Inefficient & time consuming
+<dd>3. Long non searchable list of course
+<dd>4. Scattered information
+<dd>5. Overlapping schedule
+
+<dt>Our Concept
+	<dd>	[StoryBoard](https://github.com/mobileappdevhm/CiEApp/wiki/HomePage/StoryBoard)
+	<dd>	[Persona](https://github.com/mobileappdevhm/CiEApp/wiki/HomePage/Persona)
+
+<dt>The Solution
+	<dd>	The CiE application will provide faster and simpler for the users. Some solutions are providing in the concept section. We are going to provide tools and resources for users in the application. We are going to listen to users and improve the application to guarantee that our users will come back to use our product again.    
+
+<dt> Progess
+<dd>1. Prototype :white_check_mark:
+<dd>2. Sprint 0  :white_check_mark:
+<dd>3. Sprint 1  :white_check_mark:
+<dd>4. Sprint 2  Current
 </dl>
-1. Based on outsource, Primuss
-2. Inefficient & time consuming
-3. Long non searchable list of course
-4. Scattered information
-5. Overlapping schedule
-
-# Our Concept
-[StoryBoard](https://github.com/mobileappdevhm/CiEApp/wiki/HomePage/StoryBoard)
-[Persona](https://github.com/mobileappdevhm/CiEApp/wiki/HomePage/Persona)
-
-# The Solution
-The CiE application will provide faster and simpler for the users. Some solutions are providing in the concept section. We are going to provide tools and resources for users in the application. We are going to listen to users and improve the application to guarantee that our users will come back to use our product again.    
-
-#Progess
-1. Prototype :white_check_mark:
-2. Sprint 0  :white_check_mark:
-3. Sprint 1  :white_check_mark:
-4. Sprint 2  Current
-
 [CiEapp Wiki](https://github.com/mobileappdevhm/CiEApp/wiki)
