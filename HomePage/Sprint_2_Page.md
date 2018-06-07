@@ -15,10 +15,13 @@ In this sprint, CiE app consists of the following screen:<br/>
 4. [Map](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Map2)
 ![](Images/Sprint2/Map/map1.png)
 
-5. [Favorite](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Favorite2)
+5. [TimeTable](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/TimeTable2)
+![](Images/Sprint2/TimeTable/timetable2.png)
+
+6. [Favorite](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Favorite2)
 ![](Images/Sprint2/Favorite/favorite1.png)
 
-6. [Setting](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Setting2)
+7. [Setting](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Setting2)
 ![](Images/Sprint2/Setting/setting1.png)
 
 Total Time Progress: 11 May 2018 - 25 May 2018 
