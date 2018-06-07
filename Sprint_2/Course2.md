@@ -28,7 +28,7 @@ The data in the application is make up for this progress.
 ![Defualt](Images/Sprint2/Course/course1.png)
 
 ### Defualt(Sprint1)
-![Defualt](Images/Sprint2/Course/course1.png)
+![Defualt](Images/Sprint1/Course/course1.png)
 
 ### Sort Tool(Sprint2)
 ![Sort Tool](Images/Sprint2/Course/course2.png)
@@ -40,13 +40,13 @@ The data in the application is make up for this progress.
 ![Make Favorite](Images/Sprint2/Course/course5.png)
 
 ### Make Favorite(Sprint1)
-![Make Favorite](Images/Sprint1/Course/course5.png
+![Make Favorite](Images/Sprint1/Course/course2.png
 
 ### Course Description(Sprint2)
 ![Course Description](Images/Sprint2/Course/course4.png)
 
 ### Course Description(Sprint1)
-![Course Description](Images/Sprint1/Course/course4.png)
+![Course Description](Images/Sprint1/Course/course3.png)
 
 ### Conclusion
 - UI was improved.
