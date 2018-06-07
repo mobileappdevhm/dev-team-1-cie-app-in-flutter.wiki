@@ -13,7 +13,7 @@ In this sprint, CiE app consists of the following screen:<br/>
 ![](Images/Sprint2/Course/course1.png)
 
 4. [Map](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Map2)
-![](Images/Sprint2/Map/map1.jpeg)
+![](Images/Sprint2/Map/map1.png)
 
 5. [Favorite](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Favorite2)
 ![](Images/Sprint2/Favorite/favorite1.png)
