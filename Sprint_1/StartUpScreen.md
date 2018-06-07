@@ -19,6 +19,9 @@ It is start up screen of the application.
 * Fix landscape potion.
 
 ### Screenshot
+
+### Start Up Screen
 ![Start Up Screen](Images/Sprint1/StartUp/startup1.png)
 
+### Bug
 ![Bug](Images/Sprint1/StartUp/startup2.png)

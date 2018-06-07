@@ -18,5 +18,6 @@ Log in page which took input from users and retrieve personal info from the data
 * Link database and apply with the page.
 
 ### Screenshot
+### Login Screen
 ![Login Screen](Images/Sprint1/LogIn/login1.png)
 

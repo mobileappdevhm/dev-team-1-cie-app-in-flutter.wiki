@@ -21,5 +21,6 @@ Review only saved courses from the course tab. Favorite course can be enrolled i
 * Make the page able to asign the data.
 
 ### Screenshot
+### Login Screen
 ![Login Screen](Images/Sprint1/Favorite/favorite1.png)
 
