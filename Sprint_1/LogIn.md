@@ -2,7 +2,7 @@
 
 # CIE - Team 01
 
-# LogIn
+# Log-In
 Log in page which took input from users and retrieve personal info from the database. But right now, it isn’t linked to the database.
 
 ### Dependencies:
@@ -18,5 +18,5 @@ Log in page which took input from users and retrieve personal info from the data
 * Link database and apply with the page.
 
 ### Screenshot
-![Login Screen](Images/Sprint1/LogIn/login1)
+![Login Screen](Images/Sprint1/LogIn/login1.png)
 
