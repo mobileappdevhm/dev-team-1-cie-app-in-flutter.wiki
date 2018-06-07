@@ -36,8 +36,8 @@ At the moment it's static.
 * (If possible) put a link in the map to open the native Google Maps App => working
 
 ### Screenshot of Version 1
-#### Defualt Page
-![Defualt](Images/Sprint1/Map/map1.png)
+#### Default Page
+![Default](Images/Sprint1/Map/map1.png)
 
 #### Google API
 ![Google Map](Images/Sprint1/Map/map2.png)

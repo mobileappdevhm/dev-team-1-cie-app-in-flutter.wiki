@@ -23,8 +23,8 @@ Show the registration of the users. Furthermore, tools can be added. The data in
 
 ### Screenshot
 
-### Defualt
-![Defualt](Images/Sprint2/TimeTable/timetable2.png)
+### Default
+![Default](Images/Sprint2/TimeTable/timetable2.png)
 
 ### In case of the conflict.
 ![Conflict](Images/Sprint2/TimeTable/timetable1.png)

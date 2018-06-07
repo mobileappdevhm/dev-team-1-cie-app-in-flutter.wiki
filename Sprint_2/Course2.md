@@ -24,11 +24,11 @@ The data in the application is make up for this progress.
 
 ### Screenshot
 
-### Defualt(Sprint2)
-![Defualt](Images/Sprint2/Course/course1.png)
+### Default(Sprint2)
+![Default](Images/Sprint2/Course/course1.png)
 
-### Defualt(Sprint1)
-![Defualt](Images/Sprint1/Course/course1.png)
+### Default(Sprint1)
+![Default](Images/Sprint1/Course/course1.png)
 
 ### Sort Tool(Sprint2)
 ![Sort Tool](Images/Sprint2/Course/course2.png)

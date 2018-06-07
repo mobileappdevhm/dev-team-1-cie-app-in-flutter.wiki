@@ -25,8 +25,8 @@ The data in the application is make up for this progress.
 
 ### Screenshot
 
-### Defualt
-![Defualt](Images/Sprint1/Course/course1.png)
+### Default
+![Default](Images/Sprint1/Course/course1.png)
 
 ### Make Favorite
 ![Make Favorite](Images/Sprint1/Course/course2.png)
