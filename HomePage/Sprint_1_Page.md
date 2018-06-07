@@ -1,17 +1,24 @@
 ### Sprint 1
 
-In this progress, we were doing these following task:
+In this sprint, CiE app consists of the following screen:
+**NOTE: For more information please click on the link provided
 
-[Start Up Screen](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/StartUpScreen)
+1. [Start Up Screen](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/StartUpScreen)
+![](Images/Sprint1/StartUp/startup1.png)
 
-[Log-in](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/LogIn)
+2. [Log-in](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/LogIn)
+![](Images/Sprint1/LogIn/login1.png)
 
-[Course](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Course)
+3. [Course](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Course)
+![](Images/Sprint1/Course/course1.png)
 
-[Map](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Map)
+4. [Map](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Map)
+![](Images/Sprint1/Map/startup1.png)
 
-[Favorite](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Favorite)
+5. [Favorite](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Favorite)
+![](Images/Sprint1/Favorite/cie_map_improved.jpeg)
 
-[Setting](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Setting)
+6. [Setting](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Setting)
+![](Images/Sprint1/Setting/setting1.png)
 
 Total Time Progress: 11 May 2018 - 25 May 2018 
