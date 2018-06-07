@@ -23,3 +23,4 @@ Let the users able to see personal info and keep track with the courses. All inf
 ### Setting Screen with personal info
 ![Setting Screen with personal info](Images/Sprint1/Setting/setting1.png)
 
+[back](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Sprint_1_Page)

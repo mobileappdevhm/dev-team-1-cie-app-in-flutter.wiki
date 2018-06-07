@@ -31,3 +31,5 @@ Let the users able to see personal info and keep track with the courses. All inf
 ### Conclusion
 - UI was improved.
 	- Users can see better view of previous courses.
+
+[back](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Sprint_2_Page)

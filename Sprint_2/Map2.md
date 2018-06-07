@@ -35,15 +35,20 @@ At the moment it's static.
 * Put a pin on the map
 * (If possible) put a link in the map to open the native Google Maps App => working
 
-### Screenshots of Version 0.2
-![Better looking Map](Images/Sprint1/Map/cie_map_improved.jpeg)
+### Screenshot
+### Defualt Screen
+![](Images/Sprint2/Map/map1.png)
+![](Images/Sprint2/Map/map2.png)
+![](Images/Sprint2/Map/map3.png)
 
-### Screenshots of Version 0.1
-#### Current location  
+### Google Map
 
-![Current location](Images/Sprint1/Map/cie_map_current_loc.jpeg)
+![](Images/Sprint2/Map/map4.png)
 
-#### HM Lothstrasse location
-![HM Lothstrasse location](Images/Sprint1/Map/cie_map_lothstrasse.jpeg)
+### Conclusion
+- UI was improved
+	- Map view was stretch for better view.
 
 The tutorial I used to code this can be found [here](https://ericwindmill.com/zero-to-one-with-flutter-google-maps-app-pt-1/)
+
+[back](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Sprint_2_Page)

@@ -24,3 +24,4 @@ Review only saved courses from the course tab. Favorite course can be enrolled i
 ### Login Screen
 ![Login Screen](Images/Sprint1/Favorite/favorite1.png)
 
+[back](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Sprint_1_Page)

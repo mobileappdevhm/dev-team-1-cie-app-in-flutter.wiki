@@ -25,3 +25,5 @@ It is start up screen of the application.
 
 ### Bug
 ![Bug](Images/Sprint1/StartUp/startup2.png)
+
+[back](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Sprint_1_Page)

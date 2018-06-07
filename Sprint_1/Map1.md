@@ -35,6 +35,13 @@ At the moment it's static.
 * Put a pin on the map
 * (If possible) put a link in the map to open the native Google Maps App => working
 
+### Screenshot of Version 1
+#### Defualt Page
+![Defualt](Images/Sprint1/Map/map1.png)
+
+#### Google API
+![Google Map](Images/Sprint1/Map/map2.png)
+
 ### Screenshots of Version 0.2
 ![Better looking Map](Images/Sprint1/Map/cie_map_improved.jpeg)
 
@@ -47,3 +54,5 @@ At the moment it's static.
 ![HM Lothstrasse location](Images/Sprint1/Map/cie_map_lothstrasse.jpeg)
 
 The tutorial I used to code this can be found [here](https://ericwindmill.com/zero-to-one-with-flutter-google-maps-app-pt-1/)
+
+[back](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Sprint_1_Page)
