@@ -24,12 +24,12 @@ The data in the application is make up for this progress.
 * Improve UI.
 
 ### Screenshot
-![Defualt](Images/Sprint1/course1)
+![Defualt](Images/Sprint1/Course/course1)
 
-![Sort Tool](Images/Sprint1/course2)
+![Sort Tool](Images/Sprint1/Course/course2)
 
-![Search Bar](Images/Sprint1/course3)
+![Search Bar](Images/Sprint1/Course/course3)
 
-![Make Favorite](Images/Sprint1/course5)
+![Make Favorite](Images/Sprint1/Course/course5)
 
-![Course Description](Images/Sprint1/course4)
+![Course Description](Images/Sprint1/Course/course4)
