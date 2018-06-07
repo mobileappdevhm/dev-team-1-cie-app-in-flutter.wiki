@@ -15,10 +15,10 @@
 5. Overlapping schedule
 
 <h3>Our Concept</h3>
-
+<p>Our concept:</p><br></br>
 
 [StoryBoard](https://github.com/mobileappdevhm/CiEApp/wiki/HomePage/StoryBoard)
-<p>[Persona](https://github.com/mobileappdevhm/CiEApp/wiki/HomePage/Persona)</p>
+[Persona](https://github.com/mobileappdevhm/CiEApp/wiki/HomePage/Persona)
 
 
 <h3>The Solution</h3>
