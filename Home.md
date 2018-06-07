@@ -17,9 +17,10 @@ There are several problems of the traditional way which make the users feel unco
 ### Our Concept
 
 [StoryBoard](https://github.com/mobileappdevhm/CiEApp/wiki/HomePage/StoryBoard)
+
 [Persona](https://github.com/mobileappdevhm/CiEApp/wiki/HomePage/Persona)
 
-### The Solution
+### Our Solution
 The CiE application will provide faster and simpler for the users. Some solutions are providing in the concept section. We are going to provide tools and resources for users in the application. We are going to listen to users and improve the application to guarantee that our users will come back to use our product again.  
 
 ### Progess
