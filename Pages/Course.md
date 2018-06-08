@@ -53,4 +53,4 @@ The data in the application is make up for this progress.
 - Sort was included.
 - Search was included.
 
-[back](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Sprint_2_Page)
+[home](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki)

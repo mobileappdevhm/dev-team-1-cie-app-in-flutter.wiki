@@ -30,4 +30,4 @@ Show the registration of the users. Furthermore, tools can be added. The data in
 ![Conflict](Images/Sprint2/TimeTable/timetable1.png)
 
 
-[back](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Sprint_2_Page)
+[home](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki)

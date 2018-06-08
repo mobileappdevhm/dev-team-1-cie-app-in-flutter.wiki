@@ -51,4 +51,4 @@ At the moment it's static.
 
 The tutorial I used to code this can be found [here](https://ericwindmill.com/zero-to-one-with-flutter-google-maps-app-pt-1/)
 
-[back](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Sprint_2_Page)
+[home](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki)

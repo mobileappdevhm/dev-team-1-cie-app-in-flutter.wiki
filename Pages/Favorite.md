@@ -30,4 +30,4 @@ Review only saved courses from the course tab. Favorite course can be enrolled i
 ### Conclusion
 - UI was improved.
 
-[back](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Sprint_2_Page)
+[home](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki)
