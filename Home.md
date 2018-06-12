@@ -28,7 +28,7 @@ The CiE application will provide faster and simpler for the users. Some solution
 
 ### Progress
 
-![](Images/HomePage/projectmilestone.png)
+![Project Milestone](Images/HomePage/projectmilestone.png)
 
 1. [Prototype](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/PrototypePage) :white_check_mark:
 2. [Sprint 0](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Sprint_0_Page)  :white_check_mark:
