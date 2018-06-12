@@ -36,14 +36,38 @@ The CiE application will provide faster and simpler for the users. Some solution
 
 ### Group Members
 
-1. Andreas Neumeier
-2. Tobias Redl
-3. Sean Wallace
-4. Oliver Stefan Hauser
-5. Fai Phalita Lambrechts
-6. Phum Tanggasemsun
-7. Eduard Bartolovic
-8. Justine Giulia Probst
+#### Team Leader
+
+* Andreas Neumeier
+* Tobias Redl
+
+The Team Leaders are responsible for all the reviews of new pull request. Before a pull request could be merged, one of the team leaders has to approve it. Also they are responsible that all the opened issues are getting closed till the end of the sprint and therefore they are searching for assignees or assign them to themselves. Another task of the Team Leaders is to take care of travis and coveralls. The Leaders are developers too and have to produce code.
+
+#### Chief of Tests
+
+* Eduard Bartolovic
+* Oliver Stefan Hauser
+
+The testing team is responsible, that the app is well tested. Therefor they are writing many tests and bring the code coverage to a high level. If they find a bug, they will open an issue and find a fitting assignee who will then fit the problem. If there is not much to do in testing, the testers are getting their hands dirty by writing code :-)
+
+#### Chief of UI
+
+* Justine Giulia Probst
+
+UI is very important, the UI team has a eye on it and is reporting any found bugs or problems directly to the developers. If it is a small fit, the UI team is fixing it without the help of the coders.
+
+#### Chief of Code
+
+* Sean Wallace
+* Fai Phalita Lambrechts
+
+The coding guys are mainly responsible to write code of a good quality. They are solving issues and implement new features. Sometimes they are writing tests too :-)
+
+#### Chief of Wiki
+
+* Phum Tanggasemsun
+
+As far as everything has to be documented, this subteam is providing a wiki with all needed information.
 
 ### Advisor
 
