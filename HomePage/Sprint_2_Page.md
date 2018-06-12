@@ -24,6 +24,6 @@ In this sprint, CiE app consists of the following screen:<br/>
 7. [Setting](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Setting)
 ![](Images/Sprint2/Setting/setting1.png)
 
-Total Time Progress: 11 May 2018 - 25 May 2018 
+Total Time Progress: 25 May 2018 - 8 June 2018 
 
 [Back](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki)
