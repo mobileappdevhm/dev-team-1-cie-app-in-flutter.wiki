@@ -28,7 +28,7 @@ In this sprint, CiE app consists of the following screen:<br/>
 ![](Images/Sprint3/Profile/Profile_ios_S3.PNG)
 
 9. Privacy Policy
-![](Images/Sprint3/Extras/PrivacyPolicy_ios_S3.PNG)
+![](Images/Sprint3/Extras/PrivacyPoliciy_ios_S3.PNG)
 
 10. Taken Courses
 ![](Images/Sprint3/Extras/TakenCourses_ios_S3.PNG)
