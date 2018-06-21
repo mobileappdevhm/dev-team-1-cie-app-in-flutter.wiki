@@ -13,16 +13,18 @@ The data in the application is make up for this progress.
   `url_launcher: "^3.0.1"`
 
 ### What it does:
-* Contain all courses in English.
-* Contain course description.
-* Provide search and sort method.
-* Provide favorite toggle to save specific courses.
+* Contains all courses in English.
+* Contains course description.
+* Provides search and sort method.
+* Provides favorite toggle to save specific courses.
 
 
 ### Next steps:
 * Implement real data.
 
 ### Screenshot
+### Default(Sprint3)
+![Default](Images/Sprint3/Course/CourseList_ios_S3.PNG)
 
 ### Default(Sprint2)
 ![Default](Images/Sprint2/Course/course1.png)
@@ -41,6 +43,9 @@ The data in the application is make up for this progress.
 
 ### Make Favorite(Sprint1)
 ![Make Favorite](Images/Sprint1/Course/course2.png
+
+### Course Description(Sprint3)
+![Course Description](Images/Sprint3/Course/CourseDetails_ios_S3.PNG)
 
 ### Course Description(Sprint2)
 ![Course Description](Images/Sprint2/Course/course4.png)
