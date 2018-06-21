@@ -22,6 +22,8 @@ Show the registration of the users. Furthermore, tools can be added. The data in
 * Notification.
 
 ### Screenshot
+### Sprint3 Default
+![Default](Images/Sprint3/Schedule/Schedule_ios_S3.PNG)
 
 ### Default
 ![Default](Images/Sprint2/TimeTable/timetable2.png)
