@@ -16,7 +16,8 @@ It is start up screen of the application.
 * Make user willing to use the application
 
 ### Next steps:
-* Fix landscape potion.
+* Fix landscape view.
+[edit] The team decided to disable landscape view.
 
 ### Screenshot
 
