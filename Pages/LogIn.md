@@ -3,7 +3,7 @@
 # CIE - Team 01
 
 # Log-In
-Log in page which took input from users and retrieve personal info from the database. But right now, it isn’t linked to the database.
+Log in page which took input from users and retrieve personal info from the database. But right now, it isnâ€™t linked to the database.
 
 ### Dependencies:
   `sdk: flutter`
@@ -20,6 +20,6 @@ Log in page which took input from users and retrieve personal info from the data
 
 ### Screenshot
 ### Login Screen
-![Login Screen](Images/Sprint2/LogIn/login1.png)
+![Login Screen](Images/Sprint3/LogIn/Login_ios_S3.PNG)
 
 [home](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki)
