@@ -3,8 +3,7 @@
 # CIE - Team 01
 
 # Map tab
-This is a very basic implementation of the Map feature of out CiE App,
-At the moment it's static.
+Using the googleMaps API, a tab on the map can launch Google Maps and give directions to the campus. 
 
 ### Dependencies:
 `location: "^1.2.0"`  
@@ -28,15 +27,16 @@ At the moment it's static.
 
 ### What it does:
 * Show a map of the three Hochschule Muenchen campuses
-* Show your current location in the map by actually getting your device location (not anymore a.t.m.). 
+* Show your current location in the map and giving you directions to the campus. 
 
 ### Next steps:
-* Make it full screen or at least nicer => almost done, buttons still off a bit
-* Put a pin on the map
-* (If possible) put a link in the map to open the native Google Maps App => working
+* Display preferred Maps first
 
 ### Screenshot
 ### Default Screen
+**Sprint 3**
+1[](Images/Sprint3/Map/Maps_ios_S3.PNG)
+**Sprint 2**
 ![](Images/Sprint2/Map/map1.png)
 ![](Images/Sprint2/Map/map2.png)
 ![](Images/Sprint2/Map/map3.png)
@@ -49,6 +49,6 @@ At the moment it's static.
 - UI was improved
 	- Map view was stretch for better view.
 
-The tutorial I used to code this can be found [here](https://ericwindmill.com/zero-to-one-with-flutter-google-maps-app-pt-1/)
+The tutorial I used to code the first basic working example can be found [here](https://ericwindmill.com/zero-to-one-with-flutter-google-maps-app-pt-1/)
 
 [home](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki)
