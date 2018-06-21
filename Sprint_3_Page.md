@@ -4,7 +4,7 @@ In this sprint, CiE app consists of the following screen:<br/>
 **NOTE: For more information please click on the link provided**
 
 1. [Start Up Screen](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/StartUpScreen)
-![](Images/Sprint3/StartUp/Startup_ios_S3.png)
+![](Images/Sprint3/StartUp/Startup_ios_S3.PNG)
 
 2. [Log-in](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/LogIn)
 ![](Images/Sprint3/LogIn/Login_ios_S3.png)
@@ -12,7 +12,7 @@ In this sprint, CiE app consists of the following screen:<br/>
 3. [Course](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Course)
 ![](Images/Sprint3/Course/CourseList_ios_S3.png)
 
-4. Couse Details
+4. Course Details
 ![](Images/Sprint3/Course/CourseDetails_ios_S3.png)
 
 5. [Map](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Map)
