@@ -57,5 +57,6 @@ The data in the application is make up for this progress.
 - UI was improved.
 - Sort was included.
 - Search was included.
+- Added NINE API to display real courses
 
 [home](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki)
