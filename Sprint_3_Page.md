@@ -27,6 +27,11 @@ In this sprint, CiE app consists of the following screen:<br/>
 8. [Profile](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Setting)
 ![](Images/Sprint3/Profile/Profile_ios_S3.PNG)
 
+9. Privacy Policy
+![](Images/Sprint3/Extras/PrivacyPolicy_ios_S3.PNG)
+
+10. Taken Courses
+![](Images/Sprint3/Extras/TakenCourses_ios_S3.PNG)
 Total Time Progress: 8 June 2018 - 22 June 2018
 
 [Back](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki)
