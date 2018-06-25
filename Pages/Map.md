@@ -34,9 +34,7 @@ Using the googleMaps API, a tab on the map can launch Google Maps and give direc
 
 ### Screenshot
 ### Default Screen
-**Sprint 3**
 1[](Images/Sprint3/Map/Maps_ios_S3.PNG)
-**Sprint 2**
 ![](Images/Sprint2/Map/map1.png)
 ![](Images/Sprint2/Map/map2.png)
 ![](Images/Sprint2/Map/map3.png)
