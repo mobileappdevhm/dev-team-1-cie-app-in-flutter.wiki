@@ -33,15 +33,14 @@ Using the googleMaps API, a tab on the map can launch Google Maps and give direc
 * Display preferred Maps first
 
 ### Screenshot
-### Default Screen
-1[](Images/Sprint3/Map/Maps_ios_S3.PNG)
-![](Images/Sprint2/Map/map1.png)
-![](Images/Sprint2/Map/map2.png)
-![](Images/Sprint2/Map/map3.png)
+1. Default Screen
+![Defualt Screen1](Images/Page/Map/map1.png)
+![Defualt Screen2]((Images/Page/Map/map2.png))
+![Defualt Screen3]((Images/Page/Map/map3.png))
 
-### Google Map
+2. Google Map
 
-![](Images/Sprint2/Map/map4.png)
+![Google Map]((Images/Page/Map/map4.png))
 
 ### Conclusion
 - UI was improved

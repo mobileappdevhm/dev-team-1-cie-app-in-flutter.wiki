@@ -14,17 +14,11 @@ It is start up screen of the application.
 ### What it does:
 * Start up screen
 * Make user willing to use the application
-
-### Next steps:
-* Fix landscape view.
-[edit] The team decided to disable landscape view.
+* Landscape View is unavailable
 
 ### Screenshot
 
 ### Start Up Screen
 ![Start Up Screen](Images/Sprint2/StartUp/startup1.png)
-
-### Bug
-![Bug](Images/Sprint2/StartUp/startup2.png)
 
 [home](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki)
