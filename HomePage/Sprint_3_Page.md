@@ -1,29 +1,37 @@
-### Sprint 2
+### Sprint 3
 
 In this sprint, CiE app consists of the following screen:<br/>
-**NOTE: For more information please click on the link provided
+**NOTE: For more information please click on the link provided**
 
 1. [Start Up Screen](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/StartUpScreen)
-![](Images/Sprint2/StartUp/startup1.png)
+![](Images/Sprint3/StartUp/Startup_ios_S3.PNG)
 
 2. [Log-in](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/LogIn)
-![](Images/Sprint2/LogIn/login1.png)
+![](Images/Sprint3/LogIn/Login_ios_S3.PNG)
 
 3. [Course](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Course)
-![](Images/Sprint2/Course/course1.png)
+![](Images/Sprint3/Course/CourseList_ios_S3.PNG)
 
-4. [Map](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Map)
-![](Images/Sprint2/Map/map1.png)
+4. Course Details
+![](Images/Sprint3/Course/CourseDetails_ios_S3.PNG)
 
-5. [TimeTable](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/TimeTable)
-![](Images/Sprint2/TimeTable/timetable2.png)
+5. [Map](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Map)
+![](Images/Sprint3/Map/Maps_ios_S3.PNG)
 
-6. [Favorite](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Favorite)
-![](Images/Sprint2/Favorite/favorite1.png)
+6. [Schedule](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/TimeTable)
+![](Images/Sprint3/Schedule/Schedule_ios_S3.PNG)
 
-7. [Setting](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Setting)
-![](Images/Sprint2/Setting/setting1.png)
+7. [Favorites](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Favorite)
+![](Images/Sprint3/Favorite/Favorites_ios_S3.PNG)
 
-Total Time Progress: 25 May 2018 - 8 June 2018 
+8. [Profile](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki/Setting)
+![](Images/Sprint3/Profile/Profile_ios_S3.PNG)
+
+9. Privacy Policy
+![](Images/Sprint3/Extras/PrivacyPoliciy_ios_S3.PNG)
+
+10. Taken Courses
+![](Images/Sprint3/Extras/TakenCourses_ios_S3.PNG)
+Total Time Progress: 8 June 2018 - 22 June 2018
 
 [Back](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki)
