@@ -35,12 +35,12 @@ Using the googleMaps API, a tab on the map can launch Google Maps and give direc
 ### Screenshot
 1. Default Screen
 ![Default Screen1](Images/Page/Map/map1.png)
-![Default Screen2]((Images/Page/Map/map2.png)
-![Default Screen3]((Images/Page/Map/map3.png)
+![Default Screen2](Images/Page/Map/map2.png)
+![Default Screen3](Images/Page/Map/map3.png)
 
 2. Google Map
 
-![Google Map]((Images/Page/Map/map4.png)
+![Google Map](Images/Page/Map/map4.png)
 
 ### Conclusion
 - UI was improved

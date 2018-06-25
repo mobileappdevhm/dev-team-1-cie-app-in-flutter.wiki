@@ -21,11 +21,14 @@ Review only saved courses from the course tab. Favorite course can be enrolled i
 * Make the registration possible.
 
 ### Screenshot
-### Favorite Tab(Sprint 2)
-![Favorite Tab](Images/Sprint2/Favorite/favorite1.png)
+1. Default Screen
+![Default Screen](Images/Page/Favorite/favorite1.png)
 
-### Favorite Tab(Sprint 1)
-![Favorite Tab](Images/Sprint1/Favorite/favorite1.png)
+2. Log-in Required
+![Log-In Warning](Images/Page/Favorite/favorite2.png)
+
+3. Acknowledgement
+![Acknowledgement](Images/Page/Favorite/favorite3.png)
 
 ### Conclusion
 - UI was improved.
