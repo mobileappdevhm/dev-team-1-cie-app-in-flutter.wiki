@@ -22,14 +22,16 @@ Show the registration of the users. Furthermore, tools can be added. The data in
 * Notification.
 
 ### Screenshot
-### Sprint3 Default
-![Default](Images/Sprint3/Schedule/Schedule_ios_S3.PNG)
+1. Default Screen
+![Default Screen](Images/Page/TimeTable/timetable1.png)
 
-### Default
-![Default](Images/Sprint2/TimeTable/timetable2.png)
+2. Hide
+![Hide Date](Images/Page/TimeTable/timetable2.png)
 
-### In case of the conflict.
-![Conflict](Images/Sprint2/TimeTable/timetable1.png)
+3. Conflict
+![Conflict](Images/Page/TimeTable/timetable3.png)
 
+4. Conflict Message
+![Conflict](Images/Page/TimeTable/timetable4.png)
 
 [home](https://github.com/mobileappdevhm/dev-team-1-cie-app-in-flutter/wiki)

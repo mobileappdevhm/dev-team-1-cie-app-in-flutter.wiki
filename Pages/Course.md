@@ -45,6 +45,9 @@ The data in the application is make up for this progress.
 7. Favorite
 ![Make Favorite](Images/Page/Course/course7.png)
 
+8. Conflict Warning
+![Warning](Images/Page/Course/course8.png)
+
 ### Conclusion
 - UI was improved.
 - Sort was included.
