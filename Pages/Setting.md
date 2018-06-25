@@ -19,14 +19,23 @@ Let the users able to see personal info and keep track with the courses. All inf
 * Retrieve the data from the database.
 
 ### Screenshot
-### Setting Screen with personal info(Sprint2)
-![Setting Screen with personal info](Images/Sprint2/Setting/setting1.png)
+1. Guest User Screen
+![Guest User Screen](Images/Page/Setting/setting1.png)
 
-### Setting Screen with personal info(Sprint1)
-![Setting Screen with personal info](Images/Sprint1/Setting/setting1.png)
+2. User Screen
+![User Screen](Images/Page/Setting/setting2.png)
 
-### Previous courses reviewer
-![Previous courses reviewer](Images/Sprint2/Setting/setting2.png)
+3. English Privacy
+![English Privacy](Images/Page/Setting/setting3.png)
+
+4. German Privacy
+![German Privacy](Images/Page/Setting/setting4.png)
+
+5. Contract International Office
+![Email](Images/Page/Setting/setting5.png)
+
+6. Course History
+![History](Images/Page/Setting/setting6.png)
 
 ### Conclusion
 - UI was improved.
